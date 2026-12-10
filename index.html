@@ -3,30 +3,191 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chính sách Quyền riêng tư & Xóa tài khoản - Ghim</title>
+  <title>Ghim - Privacy Policy & Account Deletion</title>
   <style>
-    body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
-    h1, h2 { color: #1a73e8; }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #333;
+    }
+
+    h1, h2 {
+      color: #1a73e8;
+    }
+
+    .lang-switch {
+      margin-bottom: 20px;
+    }
+
+    .lang-switch button {
+      padding: 8px 16px;
+      margin-right: 8px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #1a73e8;
+      color: white;
+    }
+
+    .lang-switch button:hover {
+      background: #1557b0;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+
+    a {
+      color: #1a73e8;
+    }
   </style>
 </head>
 <body>
-  <h1>Chính sách Quyền riêng tư & Hướng dẫn Xóa tài khoản - Ghim </h1>
-  <p>Cập nhật lần cuối: Tháng 12/2026</p>
+
+<div class="lang-switch">
+  <button onclick="showLang('vi')">Tiếng Việt</button>
+  <button onclick="showLang('en')">English</button>
+</div>
+
+<!-- Vietnamese -->
+<div id="vi" class="lang-content active">
+
+  <h1>Chính sách Quyền riêng tư & Hướng dẫn Xóa tài khoản - Ghim</h1>
+
+  <p><strong>Cập nhật lần cuối:</strong> Tháng 12/2026</p>
 
   <h2>1. Thu thập và sử dụng dữ liệu</h2>
-  <p>Ứng dụng <strong>Ghim</strong> cho phép người dùng lưu trữ ghi chú cục bộ trên thiết bị hoặc đăng nhập bằng tài khoản Google (OAuth) để đồng bộ và chia sẻ dữ liệu qua Google Drive cá nhân. Chúng tôi không lưu trữ dữ liệu ghi chú của bạn trên máy chủ riêng.</p>
 
-  <h2>2. Hướng dẫn xóa tài khoản và dữ liệu (Delete Account)</h2>
-  <p>Người dùng có thể xóa toàn bộ dữ liệu và ngắt kết nối tài khoản khỏi ứng dụng Ghim bất cứ lúc nào bằng cách thực hiện theo các bước sau:</p>
+  <p>
+    Ứng dụng <strong>Ghim</strong> cho phép người dùng lưu trữ ghi chú cục bộ
+    trên thiết bị hoặc đăng nhập bằng tài khoản Google (OAuth) để đồng bộ và
+    sao lưu dữ liệu trên Google Drive cá nhân.
+  </p>
+
+  <p>
+    Chúng tôi không lưu trữ dữ liệu ghi chú của người dùng trên máy chủ riêng.
+    Dữ liệu được lưu trên thiết bị của người dùng hoặc trên tài khoản Google
+    Drive do người dùng sở hữu.
+  </p>
+
+  <h2>2. Hướng dẫn xóa tài khoản và dữ liệu</h2>
+
+  <p>
+    Người dùng có thể xóa toàn bộ dữ liệu và ngắt kết nối tài khoản bất cứ lúc
+    nào bằng các bước sau:
+  </p>
+
   <ol>
-    <li>Mở ứng dụng <strong>Ghim</strong> trên điện thoại, vào mục <strong>Cài đặt (Settings)</strong>.</li>
-    <li>Chọn <strong>Đăng xuất / Xóa dữ liệu cục bộ</strong> để xóa toàn bộ dữ liệu lưu trên thiết bị.</li>
-    <li>Truy cập <a href="https://google.com" target="_blank">Quản lý quyền truy cập Google</a>, tìm ứng dụng <strong>Ghim</strong> và chọn <strong>Xóa quyền truy cập (Remove Access)</strong> để thu hồi kết nối OAuth.</li>
-    <li>Nếu bạn muốn xóa các bản sao lưu đã đồng bộ, hãy mở <strong>Google Drive</strong> của bạn và xóa thư mục/tệp dữ liệu của Ghim.</li>
+    <li>Mở ứng dụng <strong>Ghim</strong>.</li>
+    <li>Vào <strong>Cài đặt (Settings)</strong>.</li>
+    <li>Chọn <strong>Đăng xuất / Xóa dữ liệu cục bộ</strong>.</li>
+    <li>
+      Truy cập
+      <a href="https://myaccount.google.com/permissions" target="_blank">
+        Google Account Permissions
+      </a>
+      và thu hồi quyền truy cập của ứng dụng Ghim.
+    </li>
+    <li>
+      Nếu muốn xóa dữ liệu đã đồng bộ, hãy mở Google Drive của bạn và xóa thư
+      mục hoặc tệp dữ liệu do ứng dụng Ghim tạo ra.
+    </li>
   </ol>
-<ol>Lưu ý: Sau khi thực hiện các bước trên, toàn bộ dữ liệu liên kết của bạn (gồm thông tin đăng nhập OAuth, ghi chú cục bộ và tệp đồng bộ trên Google Drive nếu bạn xóa) sẽ được xóa vĩnh viễn ngay lập tức. Chúng tôi không giữ lại bất kỳ bản sao dữ liệu cá nhân nào trên máy chủ.</ol>
+
+  <p>
+    <strong>Lưu ý:</strong> Sau khi thực hiện các bước trên, dữ liệu cục bộ,
+    quyền truy cập Google OAuth và các bản sao lưu trên Google Drive (nếu được
+    người dùng xóa) sẽ bị xóa vĩnh viễn. Chúng tôi không duy trì bất kỳ bản sao
+    dữ liệu cá nhân nào trên máy chủ riêng.
+  </p>
+
   <h2>3. Liên hệ</h2>
-  <p>Nếu có thắc mắc về quyền riêng tư hoặc cần hỗ trợ xóa dữ liệu, vui lòng liên hệ qua email: <strong>phamtuyetly098@gmail.com</strong></p>
+
+  <p>
+    Nếu có thắc mắc về quyền riêng tư hoặc cần hỗ trợ xóa dữ liệu, vui lòng liên
+    hệ:
+    <strong>phamtuyetly098@gmail.com</strong>
+  </p>
+
+</div>
+
+<!-- English -->
+<div id="en" class="lang-content">
+
+  <h1>Privacy Policy & Account Deletion Instructions - Ghim</h1>
+
+  <p><strong>Last updated:</strong> December 2026</p>
+
+  <h2>1. Data Collection and Usage</h2>
+
+  <p>
+    <strong>Ghim</strong> allows users to store notes locally on their devices or
+    sign in with a Google account (OAuth) to synchronize and back up data using
+    their personal Google Drive.
+  </p>
+
+  <p>
+    We do not store users' note data on our own servers. Data is stored either
+    on the user's device or within the user's own Google Drive account.
+  </p>
+
+  <h2>2. Account and Data Deletion</h2>
+
+  <p>
+    Users can delete their data and disconnect their accounts at any time by
+    following these steps:
+  </p>
+
+  <ol>
+    <li>Open the <strong>Ghim</strong> application.</li>
+    <li>Go to <strong>Settings</strong>.</li>
+    <li>Select <strong>Sign Out / Delete Local Data</strong>.</li>
+    <li>
+      Visit
+      <a href="https://myaccount.google.com/permissions" target="_blank">
+        Google Account Permissions
+      </a>
+      and remove Ghim's access.
+    </li>
+    <li>
+      If you wish to delete synchronized backups, open your Google Drive and
+      delete the folders or files created by Ghim.
+    </li>
+  </ol>
+
+  <p>
+    <strong>Note:</strong> After completing these steps, local data, OAuth
+    authorization, and Google Drive backups (if deleted by the user) will be
+    permanently removed. We do not retain copies of personal user data on our
+    own servers.
+  </p>
+
+  <h2>3. Contact</h2>
+
+  <p>
+    For privacy-related questions or data deletion assistance, please contact:
+    <strong>phamtuyetly098@gmail.com</strong>
+  </p>
+
+</div>
+
+<script>
+  function showLang(lang) {
+    document.querySelectorAll('.lang-content').forEach(el => {
+      el.classList.remove('active');
+    });
+
+    document.getElementById(lang).classList.add('active');
+    document.documentElement.lang = lang;
+  }
+</script>
+
 </body>
 </html>
-
